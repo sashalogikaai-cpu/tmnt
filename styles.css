@@ -1,0 +1,56 @@
+body {
+  font-family: Roboto, sans-serif;
+  margin: 0;
+  color: lightgreen;
+  background-image: url("bg.avif");
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-shadow: 4px 4px 4px white;
+}
+
+h1 {
+  text-align: center;
+  text-shadow: 2px 2px 12px white;
+}
+
+h6 {
+  text-align: center;
+}
+.flex-item {
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+  margin: 0 20px;
+}
+
+.flex-img {
+  max-width: 200px;
+  max-height: 200px;
+  box-shadow: 4px 4px 4px 10px white;
+}
+
+p {
+  text-shadow: 1px 1px 4px white;
+}
+h3 {
+  text-align: center;
+  border: 10px;
+}
+
+.video-border {
+  box-shadow: 4px 4px 4px 10px;
+  margin: 20px;
+  display: flex;
+}
+
+.image-pro {
+  box-shadow: 4px 4px 4px 10px;
+}
+
+header{
+    background-color: #000;
+    margin-top: -20px;
+    padding-bottom: 40px;
+    padding-top: 40px;
+    margin-bottom: 30px;
+}
